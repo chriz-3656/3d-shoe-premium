@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F2EFE9;
+  --color-primary-light: #F9F7F3;
+  --color-primary-medium: #E8E4DB;
+  --color-primary-lightest: #FFFFFF;
+  
+  --color-accent: #8C7B65;
+  --color-accent-dark: #706251;
+  --color-accent-darkest: #554A3D;
+  
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #4A4A4A;
+  --color-text-tertiary: #7D7D7D;
+
+  --font-geist: var(--font-geist-sans);
+  --font-inter: var(--font-inter);
+  --font-syncopate: var(--font-syncopate);
+}
+
+:root {
+  --foreground: #1A1A1A;
+  --background: #F2EFE9;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar for Lenis compatibility and sleek look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E8E4DB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #AFA89D;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8C7B65;
+}
+
+/* Utility classes for text and effects */
+@layer utilities {
+  .text-huge {
+    font-size: clamp(4rem, 15vw, 12rem);
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+  }
+  
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  
+  .glow-text {
+    text-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+  }
+  
+  .text-outline {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+    color: transparent;
+  }
+}
+
+
