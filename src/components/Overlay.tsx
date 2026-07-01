@@ -115,7 +115,7 @@ export default function Overlay() {
           {/* EXTRA CONTENT BLOCK TO FILL EMPTINESS */}
           <motion.div 
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} 
-            className="w-full mt-32 border border-white/10 rounded-2xl bg-black/40 backdrop-blur-md p-12 text-center relative overflow-hidden group"
+            className="w-full mt-32 border border-white/10 rounded-2xl bg-primary/40 backdrop-blur-md p-12 text-center relative overflow-hidden group"
           >
             <div className="absolute inset-0 bg-gradient-to-r from-accent/0 via-accent/5 to-accent/0 opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
             <h3 className="text-3xl font-syncopate font-bold mb-6 text-white">THE DEVELOPER</h3>
@@ -167,7 +167,7 @@ export default function Overlay() {
       </section>
 
       {/* 09 SPECIFICATIONS */}
-      <section className="section-specs py-32 w-full bg-black relative z-20 pointer-events-auto">
+      <section className="section-specs py-32 w-full bg-primary relative z-20 pointer-events-auto">
         <div className="w-full max-w-7xl mx-auto px-6">
            <span className="text-accent font-syncopate text-sm tracking-widest mb-12 block text-center">07 // SPECIFICATIONS</span>
            
@@ -193,7 +193,7 @@ export default function Overlay() {
                  { q: 'HOW DO I CARE FOR VEGAN LEATHER?', a: 'Wipe with a damp cloth and natural soap. Avoid harsh chemicals.' },
                  { q: 'IS THE PACKAGING ECO-FRIENDLY?', a: 'We use 100% recycled cardboard and soy-based inks for all packaging.' }
                ].map((faq, i) => (
-                 <div key={i} className="border border-white/10 rounded-lg overflow-hidden bg-black/20">
+                 <div key={i} className="border border-white/10 rounded-lg overflow-hidden bg-primary/20">
                    <button 
                      onClick={() => setActiveFaq(activeFaq === i ? null : i)}
                      className="w-full flex items-center justify-between p-6 text-left"
@@ -213,7 +213,7 @@ export default function Overlay() {
 
       {/* 12 FINAL CTA */}
       <section className="section-cta min-h-screen w-full flex flex-col items-center justify-center relative py-32 bg-transparent z-20 pointer-events-auto overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80 pointer-events-none"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent opacity-80 pointer-events-none"></div>
         <motion.div 
           initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn}
           className="text-center z-10 w-full px-6"
@@ -221,14 +221,14 @@ export default function Overlay() {
           <h2 className="text-huge font-bold font-syncopate leading-tight mb-12 text-outline hover:text-white transition-colors duration-700 cursor-pointer">
             STEP INTO<br />NATURE.
           </h2>
-          <button className="px-12 py-6 bg-white text-black font-syncopate text-sm tracking-widest font-bold hover:bg-accent transition-colors duration-500 flex items-center gap-4 mx-auto">
+          <button className="px-12 py-6 bg-white text-primary font-syncopate text-sm tracking-widest font-bold hover:bg-accent transition-colors duration-500 flex items-center gap-4 mx-auto">
             PRE-ORDER NOW <Play size={14} fill="currentColor" />
           </button>
         </motion.div>
       </section>
 
       {/* FOOTER */}
-      <footer className="w-full py-12 border-t border-white/10 bg-black z-20 relative pointer-events-auto">
+      <footer className="w-full py-12 border-t border-white/10 bg-primary z-20 relative pointer-events-auto">
         <div className="w-full max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
           <span className="font-syncopate font-bold text-xl tracking-widest text-white">TERRA</span>
           <div className="flex flex-col items-center gap-2">
