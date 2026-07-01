@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #F2EFE9;
-  --color-primary-light: #F9F7F3;
-  --color-primary-medium: #E8E4DB;
-  --color-primary-lightest: #FFFFFF;
+  --color-primary: #000000;
+  --color-primary-light: #050505;
+  --color-primary-medium: #0D0D0D;
+  --color-primary-lightest: #111111;
   
-  --color-accent: #8C7B65;
-  --color-accent-dark: #706251;
-  --color-accent-darkest: #554A3D;
+  --color-accent: #ff0000;
+  --color-accent-dark: #d90429;
+  --color-accent-darkest: #8B0000;
   
-  --color-text-primary: #1A1A1A;
-  --color-text-secondary: #4A4A4A;
-  --color-text-tertiary: #7D7D7D;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #E5E5E5;
+  --color-text-tertiary: #B5B5B5;
 
   --font-geist: var(--font-geist-sans);
   --font-inter: var(--font-inter);
@@ -20,8 +20,8 @@
 }
 
 :root {
-  --foreground: #1A1A1A;
-  --background: #F2EFE9;
+  --foreground: #FFFFFF;
+  --background: #000000;
 }
 
 body {
@@ -39,16 +39,16 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #E8E4DB;
+  background: #050505;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #AFA89D;
+  background: #222;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #8C7B65;
+  background: #444;
 }
 
 /* Utility classes for text and effects */
