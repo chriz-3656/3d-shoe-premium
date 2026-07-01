@@ -1,7 +1,7 @@
 'use client';
 
 import { motion, Variants } from 'framer-motion';
-import { ArrowDown, Check, ChevronDown, Plus, Play } from 'lucide-react';
+import { ArrowDown, Check, ChevronDown, Plus, Play, Github, Instagram } from 'lucide-react';
 import { useState } from 'react';
 
 const fadeIn: Variants = {
@@ -111,6 +111,35 @@ export default function Overlay() {
               </div>
             ))}
           </div>
+
+          {/* EXTRA CONTENT BLOCK TO FILL EMPTINESS */}
+          <motion.div 
+            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} 
+            className="w-full mt-32 border border-white/10 rounded-2xl bg-black/40 backdrop-blur-md p-12 text-center relative overflow-hidden group"
+          >
+            <div className="absolute inset-0 bg-gradient-to-r from-accent/0 via-accent/5 to-accent/0 opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <h3 className="text-3xl font-syncopate font-bold mb-6 text-white">THE DEVELOPER</h3>
+            <p className="text-text-secondary max-w-2xl mx-auto mb-10 leading-relaxed">
+              This interactive 3D cinematic experience was crafted to push the boundaries of modern web technologies. Follow my journey or explore the open-source code behind this project.
+            </p>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-6 relative z-10">
+              <a 
+                href="https://instagram.com/chriz__3656" 
+                target="_blank" rel="noreferrer"
+                className="flex items-center gap-3 px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full font-syncopate text-xs tracking-widest text-white transition-all hover:scale-105"
+              >
+                <Instagram size={16} /> @CHRIZ__3656
+              </a>
+              <a 
+                href="https://github.com/chriz-3656/3d-shoe-premium" 
+                target="_blank" rel="noreferrer"
+                className="flex items-center gap-3 px-8 py-4 bg-accent hover:bg-accent-dark border border-accent rounded-full font-syncopate text-xs tracking-widest text-white transition-all hover:scale-105"
+              >
+                <Github size={16} /> SOURCE CODE
+              </a>
+            </div>
+          </motion.div>
+
         </div>
       </section>
 
